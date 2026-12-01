@@ -48,14 +48,17 @@ Random Forest was selected as the final model based on the evaluation conducted 
 
 ```text
 sales-forecasting-system/
+├── README.md
 ├── app.py
 ├── model.pkl
 ├── feature_names.pkl
 ├── predictions.csv
+├── requirements.txt
 ├── sc.sav
+├── test.csv
+├── train.csv
 ├── templates/
-├── static/
-└── README.md
+└── static/
 ```
 
 ## Getting Started
