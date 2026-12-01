@@ -50,9 +50,9 @@ Random Forest was selected as the final model based on the evaluation conducted 
 sales-forecasting-system/
 ├── app.py
 ├── model.pkl
-├── scaler.pkl
 ├── feature_names.pkl
 ├── predictions.csv
+├── sc.sav
 ├── templates/
 ├── static/
 └── README.md
