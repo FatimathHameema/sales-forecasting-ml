@@ -15,7 +15,7 @@ model = joblib.load('model.pkl')  # or whichever model you finalized
 scaler = joblib.load('sc.sav')
 
 
-genai.configure(api_key="AIzaSyDRYDIeKNxnLSF2QQHCMQEoeVWtD3bPmsQ")  
+genai.configure(api_key="")  
 model = genai.GenerativeModel("gemini-1.5-flash")
 chat_session = model.start_chat(history=[])
 
