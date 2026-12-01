@@ -120,7 +120,7 @@ The project uses the BigMart sales dataset for model development and evaluation.
 
 ## Research Report
 
-This project is also documented in the following research report:
+This project is also documented in the following academic research paper:
 
 **Harnessing Advanced Algorithms for Sales Forecasting**  
 Fatimath Hameema Sherin  
